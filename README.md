@@ -1,16 +1,42 @@
-## Hi there 👋
+<h1 align="center">Benyamin Davami</h1>
+<p align="center"><strong>Computer Science Graduate · M.Sc. Student</strong><br />Algorithms &amp; Theory of Computation</p>
+<p align="center">Interested in efficient algorithms, the foundations of computation, and building practical software.</p>
 
-<!--
-**BenJu-T/BenJu-T** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a Computer Science graduate currently pursuing a Master’s degree focused on **Algorithms and Theory of Computation**. My background combines mathematical foundations with hands-on experience across web development, backend frameworks, databases, and Python data tools.
+
+## Education
+
+- **M.Sc. studies** — Algorithms &amp; Theory of Computation *(in progress)*
+- **B.Sc.** — Computer Science · **GPA: 17.98 / 20**
+
+## Areas of Interest
+
+- Algorithm design and analysis
+- Theory of computation
+- Backend and full-stack development
+- Data analysis with Python
+
+## Technologies
+
+| Area | Tools |
+|---|---|
+| Languages &amp; Web | Python · JavaScript · HTML · CSS |
+| Frontend | React |
+| Backend | Django · Flask · FastAPI |
+| Data | NumPy · pandas |
+| Databases | MySQL · PostgreSQL |
+| Tools &amp; Systems | Linux · Git |
+
+## Featured Project
+
+### [Algorithms & Computation Lab](https://github.com/BenJu-T/algorithms-computation-lab)
+
+A bilingual study repository with 20 progressive problem specifications, four portfolio project briefs, a 16-week roadmap, and Python reference implementations—from foundational algorithms through automata and SAT.
+
+---
+
+<p align="center"><em>Always learning, building, and strengthening the theory behind the code.</em></p>
