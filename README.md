@@ -33,16 +33,16 @@ I’m a Computer Science graduate currently pursuing a Master’s degree focused
 
 ## Technologies
 
-| Area | Tools |
+| حوزه | فناوری‌ها |
 |---|---|
-| Languages &amp; Web | Python · JavaScript · HTML · CSS |
-| Frontend &amp; Mobile | React · React Native · Next.js · Preact |
-| CSS Frameworks | Tailwind CSS · Bootstrap |
-| Backend | Django · Flask · FastAPI |
-| Build Tooling | Vite |
-| Data | NumPy · pandas |
-| Databases | MySQL · PostgreSQL |
-| Tools &amp; Systems | Linux · Git |
+| زبان‌ها و توسعه وب | Python · JavaScript · HTML · CSS |
+| فرانت‌اند و موبایل | React · React Native · Next.js · Preact |
+| فریم‌ورک‌های CSS | Tailwind CSS · Bootstrap |
+| بک‌اند | Django · Flask · FastAPI |
+| ابزارهای ساخت | Vite |
+| داده و تحلیل | NumPy · pandas |
+| پایگاه‌های داده | MySQL · PostgreSQL |
+| ابزارها و سیستم‌عامل | Linux · Git |
 
 ## Featured Project
 
