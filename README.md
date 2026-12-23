@@ -33,16 +33,19 @@ I’m a Computer Science graduate currently pursuing a Master’s degree focused
 
 ## Technologies
 
-| حوزه | فناوری‌ها |
-|---|---|
-| زبان‌ها و توسعه وب | Python · JavaScript · HTML · CSS |
-| فرانت‌اند و موبایل | React · React Native · Next.js · Preact |
-| فریم‌ورک‌های CSS | Tailwind CSS · Bootstrap |
-| بک‌اند | Django · Flask · FastAPI |
-| ابزارهای ساخت | Vite |
-| داده و تحلیل | NumPy · pandas |
-| پایگاه‌های داده | MySQL · PostgreSQL |
-| ابزارها و سیستم‌عامل | Linux · Git |
+<table align="center">
+<thead><tr><th align="center">Area</th><th align="center">Tools</th></tr></thead>
+<tbody>
+<tr><td align="center">Languages &amp; Web</td><td align="center">Python · JavaScript · HTML · CSS</td></tr>
+<tr><td align="center">Frontend &amp; Mobile</td><td align="center">React · React Native · Next.js · Preact</td></tr>
+<tr><td align="center">CSS Frameworks</td><td align="center">Tailwind CSS · Bootstrap</td></tr>
+<tr><td align="center">Backend</td><td align="center">Django · Flask · FastAPI</td></tr>
+<tr><td align="center">Build Tooling</td><td align="center">Vite</td></tr>
+<tr><td align="center">Data</td><td align="center">NumPy · pandas</td></tr>
+<tr><td align="center">Databases</td><td align="center">MySQL · PostgreSQL</td></tr>
+<tr><td align="center">Tools &amp; Systems</td><td align="center">Linux · Git</td></tr>
+</tbody>
+</table>
 
 ## Featured Project
 
