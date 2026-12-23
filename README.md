@@ -25,8 +25,9 @@ I’m a Computer Science graduate currently pursuing a Master’s degree focused
 | Area | Tools |
 |---|---|
 | Languages &amp; Web | Python · JavaScript · HTML · CSS |
-| Frontend | React |
+| Frontend &amp; Mobile | React · React Native · Next.js · Preact |
 | Backend | Django · Flask · FastAPI |
+| Build Tooling | Vite |
 | Data | NumPy · pandas |
 | Databases | MySQL · PostgreSQL |
 | Tools &amp; Systems | Linux · Git |
