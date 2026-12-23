@@ -20,7 +20,7 @@ I’m a Computer Science graduate currently pursuing a Master’s degree focused
 - **Security Technical Specialist — Persia Sys Middle East** *(Feb 2026–Present)*
   Network security, SOC, and endpoint/antivirus protection.
 
-- **Cybersecurity — Sina Bank** *(8 months)*  
+- **Cybersecurity — Sina Bank** *(May 2026–Present)*
   Experience in network security, SOC, and endpoint/antivirus protection.
 
 ## Areas of Interest
