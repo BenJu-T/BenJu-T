@@ -1,4 +1,4 @@
-[![English](https://img.shields.io/badge/English-View-blue?style=for-the-badge)](README.md) [![فارسی](https://img.shields.io/badge/فارسی-مشاهده-2ea44f?style=for-the-badge)](README.fa.md)
+**[🇬🇧 English](README.md) · [🇮🇷 فارسی](README.fa.md)**
 
 <h1 align="center">Benyamin Davami</h1>
 <p align="center"><strong>Computer Science Graduate · M.Sc. Student</strong><br />Algorithms &amp; Theory of Computation</p>
