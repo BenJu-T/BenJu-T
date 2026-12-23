@@ -4,23 +4,46 @@
 
 ---
 
-## About Me
+## About Me | درباره من
 
-I’m a Computer Science graduate currently pursuing a Master’s degree focused on **Algorithms and Theory of Computation**. My background combines mathematical foundations with hands-on experience across web development, backend frameworks, databases, and Python data tools.
+I’m a Computer Science graduate currently pursuing a Master’s degree focused on **Algorithms and Theory of Computation**. Alongside my studies, I work in cybersecurity, with experience in network security, SOC operations, and endpoint/antivirus protection.
 
-## Education
+فارغ‌التحصیل علوم کامپیوتر هستم و در مقطع کارشناسی ارشد، گرایش **الگوریتم و نظریه محاسبه** تحصیل می‌کنم. هم‌زمان در حوزه امنیت سایبری فعالیت دارم و در امنیت شبکه، SOC و حفاظت آنتی‌ویروس/Endpoint تجربه کسب کرده‌ام.
+
+## Education | تحصیلات
 
 - **M.Sc. studies** — Algorithms &amp; Theory of Computation *(in progress)*
 - **B.Sc.** — Computer Science · **GPA: 17.98 / 20**
+- **کارشناسی ارشد** — الگوریتم و نظریه محاسبه *(در حال تحصیل)*
+- **کارشناسی** — علوم کامپیوتر · **معدل: ۱۷٫۹۸ از ۲۰**
 
-## Areas of Interest
+## Experience | سوابق کاری
+
+- **Security Engineer — Persia Sys** *(Current)*  
+  Network security, SOC, and endpoint/antivirus protection. Reaching one year of experience by Bahman.  
+  **کارشناس فنی امنیت — پرشیا سیستم** *(فعلی)*  
+  امنیت شبکه، SOC و حفاظت Endpoint/آنتی‌ویروس. سابقه همکاری تا بهمن به یک سال می‌رسد.
+
+- **Cybersecurity — Sina Bank** *(8 months)*  
+  Experience in the same security areas: network security, SOC, and endpoint/antivirus protection.  
+  **امنیت سایبری — بانک سینا** *(۸ ماه)*  
+  فعالیت در همین حوزه‌ها: امنیت شبکه، SOC و حفاظت Endpoint/آنتی‌ویروس.
+
+## Areas of Interest | حوزه‌های مورد علاقه
 
 - Algorithm design and analysis
 - Theory of computation
+- Cybersecurity, network security, and SOC
 - Backend and full-stack development
 - Data analysis with Python
 
-## Technologies
+- طراحی و تحلیل الگوریتم
+- نظریه محاسبه
+- امنیت سایبری، امنیت شبکه و SOC
+- توسعه بک‌اند و فول‌استک
+- تحلیل داده با پایتون
+
+## Technologies | فناوری‌ها
 
 | Area | Tools |
 |---|---|
