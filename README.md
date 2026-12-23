@@ -1,35 +1,29 @@
+[![English](https://img.shields.io/badge/English-View-blue?style=for-the-badge)](README.md) [![فارسی](https://img.shields.io/badge/فارسی-مشاهده-2ea44f?style=for-the-badge)](README.fa.md)
+
 <h1 align="center">Benyamin Davami</h1>
 <p align="center"><strong>Computer Science Graduate · M.Sc. Student</strong><br />Algorithms &amp; Theory of Computation</p>
-<p align="center">Interested in efficient algorithms, the foundations of computation, and building practical software.</p>
+<p align="center">Cybersecurity professional focused on network security, SOC, and endpoint protection.</p>
 
 ---
 
-## About Me | درباره من
+## About Me
 
 I’m a Computer Science graduate currently pursuing a Master’s degree focused on **Algorithms and Theory of Computation**. Alongside my studies, I work in cybersecurity, with experience in network security, SOC operations, and endpoint/antivirus protection.
 
-فارغ‌التحصیل علوم کامپیوتر هستم و در مقطع کارشناسی ارشد، گرایش **الگوریتم و نظریه محاسبه** تحصیل می‌کنم. هم‌زمان در حوزه امنیت سایبری فعالیت دارم و در امنیت شبکه، SOC و حفاظت آنتی‌ویروس/Endpoint تجربه کسب کرده‌ام.
-
-## Education | تحصیلات
+## Education
 
 - **M.Sc. studies** — Algorithms &amp; Theory of Computation *(in progress)*
 - **B.Sc.** — Computer Science · **GPA: 17.98 / 20**
-- **کارشناسی ارشد** — الگوریتم و نظریه محاسبه *(در حال تحصیل)*
-- **کارشناسی** — علوم کامپیوتر · **معدل: ۱۷٫۹۸ از ۲۰**
 
-## Experience | سوابق کاری
+## Experience
 
 - **Security Engineer — Persia Sys** *(Current)*  
-  Network security, SOC, and endpoint/antivirus protection. Reaching one year of experience by Bahman.  
-  **کارشناس فنی امنیت — پرشیا سیستم** *(فعلی)*  
-  امنیت شبکه، SOC و حفاظت Endpoint/آنتی‌ویروس. سابقه همکاری تا بهمن به یک سال می‌رسد.
+  Network security, SOC, and endpoint/antivirus protection. I will reach one year with the company by Bahman.
 
 - **Cybersecurity — Sina Bank** *(8 months)*  
-  Experience in the same security areas: network security, SOC, and endpoint/antivirus protection.  
-  **امنیت سایبری — بانک سینا** *(۸ ماه)*  
-  فعالیت در همین حوزه‌ها: امنیت شبکه، SOC و حفاظت Endpoint/آنتی‌ویروس.
+  Experience in network security, SOC, and endpoint/antivirus protection.
 
-## Areas of Interest | حوزه‌های مورد علاقه
+## Areas of Interest
 
 - Algorithm design and analysis
 - Theory of computation
@@ -37,13 +31,7 @@ I’m a Computer Science graduate currently pursuing a Master’s degree focused
 - Backend and full-stack development
 - Data analysis with Python
 
-- طراحی و تحلیل الگوریتم
-- نظریه محاسبه
-- امنیت سایبری، امنیت شبکه و SOC
-- توسعه بک‌اند و فول‌استک
-- تحلیل داده با پایتون
-
-## Technologies | فناوری‌ها
+## Technologies
 
 | Area | Tools |
 |---|---|
