@@ -26,6 +26,7 @@ I’m a Computer Science graduate currently pursuing a Master’s degree focused
 |---|---|
 | Languages &amp; Web | Python · JavaScript · HTML · CSS |
 | Frontend &amp; Mobile | React · React Native · Next.js · Preact |
+| CSS Frameworks | Tailwind CSS · Bootstrap |
 | Backend | Django · Flask · FastAPI |
 | Build Tooling | Vite |
 | Data | NumPy · pandas |
