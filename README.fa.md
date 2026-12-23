@@ -36,16 +36,19 @@
 
 ## فناوری‌ها
 
-| حوزه | ابزارها و فناوری‌ها |
-|---|---|
-| زبان‌ها و وب | Python · JavaScript · HTML · CSS |
-| فرانت‌اند و موبایل | React · React Native · Next.js · Preact |
-| فریم‌ورک‌های CSS | Tailwind CSS · Bootstrap |
-| بک‌اند | Django · Flask · FastAPI |
-| ابزار ساخت | Vite |
-| داده | NumPy · pandas |
-| پایگاه داده | MySQL · PostgreSQL |
-| ابزارها و سیستم‌عامل | Linux · Git |
+<table align="center">
+<thead><tr><th align="center">حوزه</th><th align="center">ابزارها و فناوری‌ها</th></tr></thead>
+<tbody>
+<tr><td align="center">زبان‌ها و وب</td><td align="center">Python · JavaScript · HTML · CSS</td></tr>
+<tr><td align="center">فرانت‌اند و موبایل</td><td align="center">React · React Native · Next.js · Preact</td></tr>
+<tr><td align="center">فریم‌ورک‌های CSS</td><td align="center">Tailwind CSS · Bootstrap</td></tr>
+<tr><td align="center">بک‌اند</td><td align="center">Django · Flask · FastAPI</td></tr>
+<tr><td align="center">ابزار ساخت</td><td align="center">Vite</td></tr>
+<tr><td align="center">داده</td><td align="center">NumPy · pandas</td></tr>
+<tr><td align="center">پایگاه داده</td><td align="center">MySQL · PostgreSQL</td></tr>
+<tr><td align="center">ابزارها و سیستم‌عامل</td><td align="center">Linux · Git</td></tr>
+</tbody>
+</table>
 
 ## پروژه‌ی منتخب
 
