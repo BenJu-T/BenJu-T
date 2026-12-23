@@ -49,9 +49,9 @@ I’m a Computer Science graduate currently pursuing a Master’s degree focused
 
 ## Featured Project
 
-### [Algorithms & Computation Lab](https://github.com/BenJu-T/algorithms-computation-lab)
+### [Algorithms & Computation Lab](https://github.com/BenJu-T/computer-science-lab)
 
-A bilingual study repository with 20 progressive problem specifications, four portfolio project briefs, a 16-week roadmap, and Python reference implementations—from foundational algorithms through automata and SAT.
+A bilingual portfolio of 10 runnable projects—from sorting and data structures to graph algorithms, automata, databases, numerical methods, optimization, operating systems, computer graphics, and data mining.
 
 ---
 
