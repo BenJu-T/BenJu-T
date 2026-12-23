@@ -17,8 +17,8 @@ I’m a Computer Science graduate currently pursuing a Master’s degree focused
 
 ## Experience
 
-- **Security Engineer — Persia Sys** *(Current)*  
-  Network security, SOC, and endpoint/antivirus protection. I will reach one year with the company by Bahman.
+- **Security Technical Specialist — Persia Sys Middle East** *(Feb 2026–Present)*
+  Network security, SOC, and endpoint/antivirus protection.
 
 - **Cybersecurity — Sina Bank** *(8 months)*  
   Experience in network security, SOC, and endpoint/antivirus protection.
